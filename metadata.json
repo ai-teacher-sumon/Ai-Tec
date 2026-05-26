@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Remix: AI Teacher - Tom Tec Zone",
+  "description": "An AI-powered educational platform by Tom Tec Zone providing board-standard notes, exam prep, MCQ tests, and AI Photo Editing Prompts for students.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
